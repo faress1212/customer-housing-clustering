@@ -1,0 +1,16 @@
+Age,Salary,Gender,Category,SpendingScore
+22,18000,Male,Phone,32
+22,18000,Male,Phone,32
+31,46000,Female,Laptop,67
+29,,Female,Phone,55
+35,74000,Male,TV,72
+,51000,Female,Laptop,61
+41,62000,Male,Laptop,65
+26,25000,Female,Phone,40
+50,82000,Male,TV,78
+45,69000,Female,Laptop,70
+33,48000,Male,Phone,52
+28,30000,Female,Phone,45
+38,56000,Male,Laptop,60
+42,73000,Female,TV,75
+36,59000,Male,Laptop,63

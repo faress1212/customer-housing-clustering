@@ -1,0 +1,23 @@
+# Configuration for the Clustering Comparison project (K-Medoids +
+# Hierarchical Clustering on two small, separate datasets).
+
+data:
+  kmedoids_raw_path: "data/raw/kmedoids_data.csv"
+  hierarchical_raw_path: "data/raw/hierarchical_data.csv"
+  kmedoids_processed_path: "data/processed/kmedoids_data_cleaned.csv"
+  hierarchical_processed_path: "data/processed/hierarchical_data_cleaned.csv"
+
+preprocessing:
+  impute_strategy: "mean"
+
+kmedoids:
+  n_clusters: 2
+  random_state: 0
+
+hierarchical:
+  n_clusters: 2
+  linkage: "single"
+  compare_linkages: ["single", "complete", "average", "ward"]
+
+output:
+  figures_path: "reports/figures"

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Processed data (regenerate by running the pipeline)
+data/processed/*.csv
+
+# Reports
+reports/figures/*.png
